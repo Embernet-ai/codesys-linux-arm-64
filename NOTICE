@@ -1,0 +1,9 @@
+# Notice
+
+The EmberNet Source License Agreement 1.0 in the LICENSE file covers the Containerfile, Quadlet units, scripts and documentation in this repository. It does not cover anything below, and nothing in it limits your rights under the vendors' own terms.
+
+* CODESYS Control SL runtime and its package: owned by CODESYS GmbH, under the CODESYS End User License Agreement that comes with the package.
+* CodeMeter: owned by WIBU-SYSTEMS AG, under its own license terms.
+* Debian base image and the packages it installs: owned by their own open source licenses.
+
+These stay under their owners' terms. We redistribute them only as those terms allow, and we do not relicense them.

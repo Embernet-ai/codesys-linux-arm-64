@@ -159,3 +159,7 @@ The actual CODESYS .package is published at this repo's GitHub releases
 (`v4.20.0.0` currently), tracking CODESYS GmbH's upstream releases.
 Bump `CODESYS_VERSION` in the Containerfile + workflow when
 republishing for a new upstream version.
+
+## License
+
+Our packaging and documentation are under the EmberNet Source License Agreement 1.0, see [LICENSE](LICENSE). Vendor software stays under its owner's terms, see [NOTICE](NOTICE).
