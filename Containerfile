@@ -3,7 +3,7 @@
 # Embernet CODESYS Control for Linux ARM64 SL — Debian wrapper.
 #
 # Wraps the upstream CODESYS Control SL .deb (extracted from CODESYS GmbH's
-# .package distribution) in a debian:bookworm-slim base so it installs
+# .package distribution) in a debian:trixie-slim base so it installs
 # cleanly on any Linux host regardless of distro — particularly openSUSE
 # MicroOS (RPM-based) where dpkg-installing a .deb directly is not viable.
 #
@@ -25,12 +25,12 @@
 
 ARG CODESYS_VERSION=4.20.0.0
 
-FROM debian:bookworm-slim
+FROM debian:trixie-slim
 
 ARG CODESYS_VERSION
 
 LABEL org.opencontainers.image.title="Embernet CODESYS Control for Linux ARM64 SL"
-LABEL org.opencontainers.image.description="CODESYS Control runtime (PLC IEC 61131-3, ARM64) wrapped in debian:bookworm-slim for distro-agnostic deployment via Quadlet on EmberNet edge appliances"
+LABEL org.opencontainers.image.description="CODESYS Control runtime (PLC IEC 61131-3, ARM64) wrapped in debian:trixie-slim for distro-agnostic deployment via Quadlet on EmberNet edge appliances"
 LABEL org.opencontainers.image.vendor="Fireball Industries"
 LABEL org.opencontainers.image.source="https://github.com/Embernet-ai/codesys-linux-arm-64"
 LABEL codesys.version="${CODESYS_VERSION}"
