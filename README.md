@@ -1,7 +1,7 @@
 # Embernet CODESYS Control for Linux ARM64 SL
 
 Run a CODESYS Control SL PLC runtime (IEC 61131-3, ARM64) on a Raspberry Pi or any
-aarch64 Linux box as one container. It is a `debian:bookworm-slim` container
+aarch64 Linux box as one container. It is a `debian:trixie-slim` container
 deployed with Podman Quadlet, so it comes up the same way on every EmberNet edge
 appliance, whatever the distro underneath.
 
@@ -45,7 +45,7 @@ This image:
 
 ```
 codesys-linux-arm-64/
-├── Containerfile                      # debian:bookworm-slim + .deb install
+├── Containerfile                      # debian:trixie-slim + .deb install
 ├── README.md                          # this file
 ├── .github/workflows/build.yml        # multi-arch CI build + push to ghcr
 ├── quadlet/

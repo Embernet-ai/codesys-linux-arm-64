@@ -20,7 +20,7 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       # qemu-user binfmt handlers so the arm64 RUN steps execute on an x86 runner.
       # On Ubuntu 26.04 (resolute) qemu-user-static is only a virtual package
